@@ -26,8 +26,32 @@ The finite calculations depend on the correctness of the programs and the mathem
 
 ## Guide's independent check
 
-pending
+13 November 2026, the guide (Claude Code), with his own program `verification/guide/bpc.c`, written from the definition
+without reading the source programs. It uses only elementary reductions that it states itself:
+
+- A bipancyclic graph on N vertices has a Hamiltonian cycle H (its N-cycle), so it is H plus k chords and has N + k edges;
+  each chord joins vertices at odd distance >= 3 along H (bipartite, simple). Every chord set can be rotated so that one chord
+  starts at vertex 0 with its other end at distance <= N/2; the program fixes that first chord and tries all others.
+- Cycle lengths are read off the multigraph on the chord endpoints (arcs of H weighted by length, chords of weight 1),
+  enumerating all its simple cycles.
+- With k chords the cycle space has dimension k + 1, so there are at most 2^(k+1) - 1 cycles; the exact maxima of simple
+  cycles over all chord sets (census mode, any chords) are 3, 7, 15, 29 for k = 1, 2, 3, 4 (`guide-bpc-N48-and-census.log`).
+  A bipancyclic graph on N vertices needs N/2 - 1 distinct cycle lengths.
+
+Results:
+
+| N | what was checked | log |
+|---|---|---|
+| 4..46 | for k = 0, 1, 2, ... in turn, exhaustive search until a chord set works: the least k equals the claimed excess | `guide-bpc-N4-46.log` |
+| 48 | no set of 4 chords works (exhaustive, 266751140 sets); k <= 3 impossible by the census (15 < 23) | `guide-bpc-N48-and-census.log` |
+| 50..60 | no set of 4 chords works (exhaustive, on the lab VM); k <= 3 impossible by the census | `guide-bpc-k4-N50-60-vm.log` |
+| 62, 64 | k <= 4 impossible by the census (at most 29 cycles, but 30 and 31 lengths are needed) | `guide-bpc-N48-and-census.log` |
+| 4..64 | all 31 witness graphs have exactly N + e(N) edges and cycles of every even length 4..N | `guide-bpc-witnesses.log` |
+
+So every term e(N), N = 4..64, is confirmed: the witnesses give the upper bounds and the exhaustive searches and census
+give the lower bounds, independently of the source's chord-pattern reduction and certificates.
 
 ## Verdict
 
-complete — the independent witness and exhaustive computational checks for the entire table were rerun; the mathematical reductions still require human review.
+complete — the source's witnesses and exhaustive checks were replayed, and the guide's separately written program confirms
+every term from N = 4 to N = 64 (upper bounds by witnesses, lower bounds by exhaustive search and a cycle-count census).

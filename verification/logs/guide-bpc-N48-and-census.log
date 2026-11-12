@@ -1,0 +1,8 @@
+# guide, 13 Nov 2026, Apple Silicon Mac: ./bpc 48 4  (399 s)
+48 4 266751140 0
+# ./bpc 24 4 census  (38 s): maximum number of simple cycles of a Hamiltonian cycle plus 4 chords (any chords, no parity condition)
+census N=24 k=4 sets=28645375 max_simple_cycles=29 (all chords of length >= 2, no parity condition)
+# ./bpc 16 3 census; ./bpc 12 2 census; ./bpc 12 1 census
+census N=16 k=3 sets=36771 max_simple_cycles=15
+census N=12 k=2 sets=265 max_simple_cycles=7
+census N=12 k=1 sets=5 max_simple_cycles=3

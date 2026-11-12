@@ -1,0 +1,32 @@
+# guide, 13 Nov 2026: ./bpc N w <chords> for every witness in verification/witnesses.json
+N=4 chords=0 edges=4 OK
+N=6 chords=1 edges=7 simple_cycles=3 OK all even lengths 4..N
+N=8 chords=1 edges=9 simple_cycles=3 OK all even lengths 4..N
+N=10 chords=2 edges=12 simple_cycles=6 OK all even lengths 4..N
+N=12 chords=2 edges=14 simple_cycles=6 OK all even lengths 4..N
+N=14 chords=2 edges=16 simple_cycles=6 OK all even lengths 4..N
+N=16 chords=3 edges=19 simple_cycles=10 OK all even lengths 4..N
+N=18 chords=3 edges=21 simple_cycles=10 OK all even lengths 4..N
+N=20 chords=3 edges=23 simple_cycles=10 OK all even lengths 4..N
+N=22 chords=3 edges=25 simple_cycles=11 OK all even lengths 4..N
+N=24 chords=3 edges=27 simple_cycles=12 OK all even lengths 4..N
+N=26 chords=3 edges=29 simple_cycles=12 OK all even lengths 4..N
+N=28 chords=4 edges=32 simple_cycles=20 OK all even lengths 4..N
+N=30 chords=4 edges=34 simple_cycles=20 OK all even lengths 4..N
+N=32 chords=4 edges=36 simple_cycles=20 OK all even lengths 4..N
+N=34 chords=4 edges=38 simple_cycles=20 OK all even lengths 4..N
+N=36 chords=4 edges=40 simple_cycles=20 OK all even lengths 4..N
+N=38 chords=4 edges=42 simple_cycles=19 OK all even lengths 4..N
+N=40 chords=4 edges=44 simple_cycles=22 OK all even lengths 4..N
+N=42 chords=4 edges=46 simple_cycles=21 OK all even lengths 4..N
+N=44 chords=4 edges=48 simple_cycles=21 OK all even lengths 4..N
+N=46 chords=4 edges=50 simple_cycles=25 OK all even lengths 4..N
+N=48 chords=5 edges=53 simple_cycles=39 OK all even lengths 4..N
+N=50 chords=5 edges=55 simple_cycles=39 OK all even lengths 4..N
+N=52 chords=5 edges=57 simple_cycles=39 OK all even lengths 4..N
+N=54 chords=5 edges=59 simple_cycles=39 OK all even lengths 4..N
+N=56 chords=5 edges=61 simple_cycles=39 OK all even lengths 4..N
+N=58 chords=5 edges=63 simple_cycles=39 OK all even lengths 4..N
+N=60 chords=5 edges=65 simple_cycles=39 OK all even lengths 4..N
+N=62 chords=5 edges=67 simple_cycles=39 OK all even lengths 4..N
+N=64 chords=5 edges=69 simple_cycles=39 OK all even lengths 4..N
