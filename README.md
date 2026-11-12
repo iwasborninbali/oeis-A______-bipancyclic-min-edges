@@ -1,7 +1,11 @@
 # OEIS candidate (no A-number yet): minimum edges in a bipancyclic graph
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted.** (replaced by the registry tool)
+**OEIS status: not submitted; no A-number yet** (lab registry, 13 Nov 2026).
+
+- A______, minimum edges of a bipancyclic graph on 2n vertices, n = 2..32: **candidate** (2026-11-13: repository built (core c1)). Certificate: complete.
+
+Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
 
 ## Definition
