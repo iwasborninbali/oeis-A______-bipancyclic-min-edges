@@ -78,7 +78,7 @@ Expected: 31 lines ending `all even lengths present`; census maximum 29; each ex
 
 ## Provenance
 
-`athanor-combinatorics`, commit `825364bac9d797e04ba76921d04c630e3b6e29fa`; original paths `bipancyclic/solution/` and `bipancyclic/audit/` (the latter independent audit). Files copied from that commit. No archive DOI identified.
+`athanor-combinatorics`, commit `825364bac9d797e04ba76921d04c630e3b6e29fa`; original paths `bipancyclic/solution/` and `bipancyclic/audit/` (the latter independent audit). Files copied from that commit. Source archive: [Zenodo 10.5281/zenodo.24140011](https://doi.org/10.5281/zenodo.24140011).
 
 ## Author, licence
 
