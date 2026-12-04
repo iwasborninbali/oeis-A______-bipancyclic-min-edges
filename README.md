@@ -1,7 +1,7 @@
 # OEIS candidate (no A-number yet): minimum edges in a bipancyclic graph
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted; no A-number yet** (lab registry, 3 Dec 2026).
+**OEIS status: not submitted; no A-number yet** (lab registry, 4 Dec 2026).
 
 - A______, minimum edges of a bipancyclic graph on 2n vertices, n = 2..32: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. Orders 4 to 44 published (Wallis 2017, misprint at order 16); orders 46 to 64 not found elsewhere; not in the OEIS; chapter 8 of George,). Certificate: complete.
 
